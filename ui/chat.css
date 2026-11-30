@@ -28,13 +28,16 @@ body { display: flex; flex-direction: column; overflow: hidden; border: 0; }
 
 [hidden] { display: none !important; }
 
+/* A card, not a bar: inset, bordered and rounded to match Mallard's
+   floating dock headers and the Vitals XP card. overflow: hidden clips the
+   tabs' backgrounds to the rounded corners. */
 .tabs {
   display: flex;
   align-items: stretch;
   background: var(--bg-elevated);
-  border: 0;
-  border-bottom: 1px solid var(--border);
-  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin: 6px 8px 2px;   /* side margin matches .scrollback padding so text aligns */
   padding: 0;
   flex-shrink: 0;
   overflow: hidden;
